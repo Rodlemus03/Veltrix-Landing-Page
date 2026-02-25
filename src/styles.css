@@ -317,6 +317,31 @@ footer {
   font-size: 0.95rem;
 }
 
+.whatsapp-float {
+  position: fixed;
+  right: 1.1rem;
+  bottom: 1.1rem;
+  z-index: 10;
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: linear-gradient(140deg, #20c964, #0f9a48);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-2px);
+}
+
 @keyframes rise {
   from {
     opacity: 0;
@@ -345,5 +370,13 @@ footer {
 
   h1 {
     max-width: 100%;
+  }
+
+  .whatsapp-float {
+    right: 0.85rem;
+    bottom: 0.85rem;
+    width: 48px;
+    height: 48px;
+    font-size: 0.85rem;
   }
 }

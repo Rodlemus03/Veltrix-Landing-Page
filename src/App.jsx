@@ -4,7 +4,6 @@ const copy = {
   es: {
     nav: ['Servicios', 'Proceso', 'Contacto'],
     ctaPrimary: 'Agenda una llamada',
-    ctaSecondary: 'Descargar CV',
     heroTag: 'Software + IA para empresas que quieren escalar',
     heroTitle: 'Desarrollamos productos digitales que venden, automatizan y crecen contigo.',
     heroBody:
@@ -63,16 +62,17 @@ const copy = {
     contactTitle: 'Hablemos de tu proyecto',
     contactBody: 'Escribenos y te respondemos con una propuesta tecnica en menos de 24 horas.',
     contacts: [
-      { label: 'Email', value: 'hola@veltrix.tech', href: 'mailto:hola@veltrix.tech' },
-      { label: 'WhatsApp', value: '+1 (555) 123-4567', href: 'https://wa.me/15551234567' },
-      { label: 'LinkedIn', value: 'linkedin.com/company/veltrix', href: 'https://linkedin.com/company/veltrix' }
+      { label: 'Email', value: 'rodlemus03@gmail.com', href: 'mailto:rodlemus03@gmail.com' },
+      { label: 'Telefono', value: '+502 3042 6422', href: 'tel:+50230426422' },
+      { label: 'WhatsApp', value: '+502 3042 6422', href: 'https://wa.me/50230426422' },
+      { label: 'LinkedIn', value: 'linkedin.com/company/software-veltrix', href: 'https://www.linkedin.com/company/software-veltrix/about/' }
     ],
+    whatsappFloat: 'Escribenos por WhatsApp',
     footer: 'Veltrix. Tecnologia hecha para crecer negocios.'
   },
   en: {
     nav: ['Services', 'Process', 'Contact'],
     ctaPrimary: 'Book a call',
-    ctaSecondary: 'Download CV',
     heroTag: 'Software + AI for businesses ready to scale',
     heroTitle: 'We build digital products that sell, automate and grow with you.',
     heroBody:
@@ -131,10 +131,12 @@ const copy = {
     contactTitle: "Let's talk about your project",
     contactBody: 'Send us a message and get a technical proposal in less than 24 hours.',
     contacts: [
-      { label: 'Email', value: 'hello@veltrix.tech', href: 'mailto:hello@veltrix.tech' },
-      { label: 'WhatsApp', value: '+1 (555) 123-4567', href: 'https://wa.me/15551234567' },
-      { label: 'LinkedIn', value: 'linkedin.com/company/veltrix', href: 'https://linkedin.com/company/veltrix' }
+      { label: 'Email', value: 'rodlemus03@gmail.com', href: 'mailto:rodlemus03@gmail.com' },
+      { label: 'Phone', value: '+502 3042 6422', href: 'tel:+50230426422' },
+      { label: 'WhatsApp', value: '+502 3042 6422', href: 'https://wa.me/50230426422' },
+      { label: 'LinkedIn', value: 'linkedin.com/company/software-veltrix', href: 'https://www.linkedin.com/company/software-veltrix/about/' }
     ],
+    whatsappFloat: 'Chat on WhatsApp',
     footer: 'Veltrix. Technology built to grow businesses.'
   }
 };
@@ -174,7 +176,7 @@ export default function App() {
       <div className="background-layer" aria-hidden="true" />
       <header className="topbar">
         <a className="brand" href="#top" aria-label="Veltrix home">
-          <img src="/veltrix-mark.svg" alt="Veltrix logo" />
+          <img src="/logoVeltrix.png" alt="Veltrix logo" />
           <span>VELTRIX</span>
         </a>
 
@@ -213,9 +215,6 @@ export default function App() {
           <div className="hero-actions">
             <a className="btn primary" href="#contact">
               {t.ctaPrimary}
-            </a>
-            <a className="btn secondary" href="/cv-veltrix.pdf" download>
-              {t.ctaSecondary}
             </a>
           </div>
 
@@ -276,6 +275,16 @@ export default function App() {
           </div>
         </section>
       </main>
+
+      <a
+        className="whatsapp-float"
+        href="https://wa.me/50230426422"
+        target="_blank"
+        rel="noreferrer"
+        aria-label={t.whatsappFloat}
+      >
+        WA
+      </a>
 
       <footer>{t.footer}</footer>
     </div>
