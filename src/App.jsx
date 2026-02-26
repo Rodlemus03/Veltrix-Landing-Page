@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 
 const copy = {
   es: {
-    nav: ['Servicios', 'Proceso', 'Contacto'],
+    nav: ['Servicios', 'Proceso', 'Asociate', 'Contacto'],
     ctaPrimary: 'Agenda una llamada',
     heroTag: 'Software + IA para empresas que quieren escalar',
     heroTitle: 'Desarrollamos productos digitales que venden, automatizan y crecen contigo.',
@@ -59,6 +59,17 @@ const copy = {
         desc: 'Monitoreamos, optimizamos y evolucionamos tu plataforma a largo plazo.'
       }
     ],
+    partnerTitle: 'Quieres formar parte de Veltrix?',
+    partnerBody:
+      'Buscamos aliados comerciales para traer clientes, mientras Veltrix ejecuta toda la parte tecnica: analisis, desarrollo, entrega y soporte.',
+    partnerPoints: [
+      'Tu te enfocas en vender y en relacionarte con el cliente.',
+      'Nosotros construimos la solucion tecnica completa de punta a punta.',
+      'Te damos un precio base y tu defines el precio final al cliente.',
+      'Modelo ideal para agencias, freelancers y equipos comerciales.'
+    ],
+    partnerPrimary: 'Quiero asociarme',
+    partnerSecondary: 'Hablar por WhatsApp',
     contactTitle: 'Hablemos de tu proyecto',
     contactBody: 'Escribenos y te respondemos con una propuesta tecnica en menos de 24 horas.',
     contacts: [
@@ -71,7 +82,7 @@ const copy = {
     footer: 'Veltrix. Tecnologia hecha para crecer negocios.'
   },
   en: {
-    nav: ['Services', 'Process', 'Contact'],
+    nav: ['Services', 'Process', 'Partner', 'Contact'],
     ctaPrimary: 'Book a call',
     heroTag: 'Software + AI for businesses ready to scale',
     heroTitle: 'We build digital products that sell, automate and grow with you.',
@@ -128,6 +139,17 @@ const copy = {
         desc: 'We monitor, optimize and evolve your platform for long-term growth.'
       }
     ],
+    partnerTitle: 'Want to be part of Veltrix?',
+    partnerBody:
+      'We are looking for commercial partners to bring clients, while Veltrix handles the full technical side: analysis, development, delivery and support.',
+    partnerPoints: [
+      'You focus on sales and client relationships.',
+      'We build the complete technical solution end-to-end.',
+      'We give you a base price and you set your final client price.',
+      'A strong model for agencies, freelancers and sales teams.'
+    ],
+    partnerPrimary: 'I want to partner',
+    partnerSecondary: 'Chat on WhatsApp',
     contactTitle: "Let's talk about your project",
     contactBody: 'Send us a message and get a technical proposal in less than 24 hours.',
     contacts: [
@@ -183,7 +205,8 @@ export default function App() {
         <nav className="nav-links">
           <a href="#services">{t.nav[0]}</a>
           <a href="#process">{t.nav[1]}</a>
-          <a href="#contact">{t.nav[2]}</a>
+          <a href="#partner">{t.nav[2]}</a>
+          <a href="#contact">{t.nav[3]}</a>
         </nav>
 
         <div className="controls">
@@ -257,6 +280,31 @@ export default function App() {
                 <p>{phase.desc}</p>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section id="partner" className="section partner-panel">
+          <div className="section-head">
+            <h2>{t.partnerTitle}</h2>
+            <p>{t.partnerBody}</p>
+          </div>
+
+          <div className="partner-grid">
+            {t.partnerPoints.map((point, index) => (
+              <article key={point} className="partner-card">
+                <span className="partner-index">{index + 1}</span>
+                <p>{point}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="hero-actions">
+            <a className="btn primary" href="mailto:rodlemus03@gmail.com?subject=Quiero%20asociarme%20con%20Veltrix">
+              {t.partnerPrimary}
+            </a>
+            <a className="btn secondary" href="https://wa.me/50230426422" target="_blank" rel="noreferrer">
+              {t.partnerSecondary}
+            </a>
           </div>
         </section>
 
